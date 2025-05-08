@@ -214,7 +214,7 @@ const MovieList: React.FC<Props> = ({ groupId }) => {
               </Text>
               <Text style={styles.user}>Added by {item.username}</Text>
               <View>
-                <Text style={styles.ratingLabel}>Your Rating:</Text>
+                <Text style={styles.ratingLabel}>Group Rating:</Text>
                 {item.userRating > 0 ? (
                   <Text style={styles.stars}>{renderStars(item.userRating)}</Text>
                 ) : (
