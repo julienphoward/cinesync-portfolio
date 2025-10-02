@@ -1,7 +1,7 @@
 // services/MovieService.ts
+import { OMDB_API_KEY } from '@env';
 
-// Use your provided API key directly.
-const API_KEY = '***REMOVED***';
+const API_KEY = OMDB_API_KEY;
 
 // Base URLs for the two different endpoints.
 const OMDB_BASE_URL = 'http://www.omdbapi.com/';
