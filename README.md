@@ -53,15 +53,14 @@ cinesync/
 - Built **group invite** flow + Firestore rules  
 - Implemented **voting + “fairness”** ranking  
 - Wrote setup docs and moved secrets to **.env** (with history scrub)  
-
 ## Screenshots
 <p>
-  <img src="assets/screen-home.png"     width="300" alt="Home screen with groups and lists" />
-  <img src="assets/screen-search.png"   width="300" alt="Search results for movies" />
-  <img src="assets/screen-details.png"  width="300" alt="Movie details page" />
+  <img src="cinesync/assets/screen-home.png"     width="300" alt="Home screen with groups and lists" />
+  <img src="cinesync/assets/screen-search.png"   width="300" alt="Search results for movies" />
+  <img src="cinesync/assets/screen-details.png"  width="300" alt="Movie details page" />
 </p>
 <p>
-  <img src="assets/screen-fairness.png" width="300" alt="Fairness filter in action" />
+  <img src="cinesync/assets/screen-fairness.png" width="300" alt="Fairness filter in action" />
 </p>
 
 ## Security
