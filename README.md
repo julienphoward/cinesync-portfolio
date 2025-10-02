@@ -58,21 +58,21 @@ cinesync/
 <table>
   <tr>
     <td align="center">
-      <img src="cinesync/assets/screen-home.png" width="240" alt="Home screen with groups and lists" /><br/>
+      <img src="cinesync/assets/home-web.png" width="240" alt="Home screen with groups and lists" /><br/>
       <sub>Home / Groups</sub>
     </td>
     <td align="center">
-      <img src="cinesync/assets/screen-search.png" width="240" alt="Search results for movies" /><br/>
+      <img src="cinesync/assets/search-web.png" width="240" alt="Search results for movies" /><br/>
       <sub>Your Movies</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="cinesync/assets/screen-details.png" width="240" alt="Movie details page" /><br/>
+      <img src="cinesync/assets/details-web.png" width="240" alt="Movie details page" /><br/>
       <sub>Search</sub>
     </td>
     <td align="center">
-      <img src="cinesync/assets/screen-fairness.png" width="240" alt="Fairness filter in action" /><br/>
+      <img src="cinesync/assets/movies-web.png" width="240" alt="Fairness filter in action" /><br/>
       <sub>Details</sub>
     </td>
   </tr>
