@@ -2,8 +2,6 @@
 
 Collaborative movie lists for friends: invite people, search movies, vote, and pick something fair for everyone.
 
-> **Portfolio snapshot:** Secrets are loaded via `.env` (see `.env.example`). No keys in the repo history.
-
 ---
 
 ## Features
@@ -77,11 +75,6 @@ cinesync/
     </td>
   </tr>
 </table>
-
-
-## Security
-- `.env` is git-ignored; use **`.env.example`** for required variables.  
-- Historical exposed key removed via repository rewrite.  
 
 ## Credits
 Edmund Xu · Mariah Balandran · Daniel Villalon · Bryce Takaha
