@@ -56,25 +56,26 @@ cinesync/
 <table>
   <tr>
     <td align="center">
-      <img src="assets/home-web.png" width="240" alt="Home screen with groups and lists" /><br/>
+      <img src="assets/home-web.png" width="240" alt="Home screen with groups and lists"><br/>
       <sub>Home / Groups</sub>
     </td>
     <td align="center">
-      <img src="assets/search-web.png" width="240" alt="Search results for movies" /><br/>
-      <sub>Your Movies</sub>
+      <img src="assets/search-web.png" width="240" alt="Search results for movies"><br/>
+      <sub>Search</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="assets/details-web.png" width="240" alt="Movie details page" /><br/>
-      <sub>Search</sub>
+      <img src="assets/details-web.png" width="240" alt="Movie details page"><br/>
+      <sub>Details</sub>
     </td>
     <td align="center">
-      <img src="assets/movies-web.png" width="240" alt="Fairness filter in action" /><br/>
-      <sub>Details</sub>
+      <img src="assets/movies-web.png" width="240" alt="Your Movies"><br/>
+      <sub>Your Movies</sub>
     </td>
   </tr>
 </table>
+
 
 ## Credits
 Edmund Xu · Mariah Balandran · Daniel Villalon · Bryce Takaha
