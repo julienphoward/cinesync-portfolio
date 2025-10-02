@@ -58,8 +58,15 @@ My Role (Julien Howard)
     Wrote setup docs and moved secrets to .env (with history scrub)
 
 Screenshots
-<!-- Drop images in /assets and update paths below --> <p> <img src="assets/screen-search.png" width="280" /> <img src="assets/screen-details.png" width="280" /> <img src="assets/screen-group.png" width="280" /> </p>
-Security
+## Screenshots
+<p>
+  <img src="assets/screen-home.png"     width="300" alt="Home screen with groups and lists" />
+  <img src="assets/screen-search.png"   width="300" alt="Search results for movies" />
+  <img src="assets/screen-details.png"  width="300" alt="Movie details page" />
+</p>
+<p>
+  <img src="assets/screen-fairness.png" width="300" alt="Fairness filter in action" />
+</p>
 
     .env is git-ignored; use .env.example for required variables.
 
