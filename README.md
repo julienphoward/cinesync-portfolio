@@ -63,17 +63,17 @@ cinesync/
     </td>
     <td align="center">
       <img src="cinesync/assets/screen-search.png" width="240" alt="Search results for movies" /><br/>
-      <sub>Search</sub>
+      <sub>Your Movies</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
       <img src="cinesync/assets/screen-details.png" width="240" alt="Movie details page" /><br/>
-      <sub>Details</sub>
+      <sub>Search</sub>
     </td>
     <td align="center">
       <img src="cinesync/assets/screen-fairness.png" width="240" alt="Fairness filter in action" /><br/>
-      <sub>Fairness Filter</sub>
+      <sub>Details</sub>
     </td>
   </tr>
 </table>
