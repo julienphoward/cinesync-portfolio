@@ -1,18 +1,24 @@
-### Team Members
-- Julien Howard (me)
-- Edmund Xu
-- Mariah Balandran
-- Daniel Villalon
-- Bryce Takaha
+# CineSync — Movie Group App (React Native + Expo + Firebase)
 
-CineSync is a mobile app that helps groups of friends discover, share, and vote on movies together. Users can create shared movie lists, invite others to join their group, and collaborate on what to watch next. The app integrates with the OMDb API for real-time movie data and uses Firebase for authentication and data management.
+Collaborative movie lists for friends: invite people, search movies, vote, and pick something fair for everyone.
 
-### My Contributions
+> Portfolio snapshot: secrets are loaded via `.env` (see `.env.example`). No keys in the repo history.
 
-I worked on key features of CineSync, including:
+## Features
+- Group invites & join via token
+- Movie search + details (OMDb)
+- Like/dislike voting with a **“fairness”** sort
+- Authenticated routes (login / signup)
+- Real-time data with Firebase
 
-- Integrated the OMDb API for real-time movie data
-- Designed and implemented the UI and backend for movie search and detail display
-- Built group invite functionality using Firebase
-- Developed movie voting and sorting based on likes/dislikes
-- Created our signature "fairness filter" to balance recommendations
+## Tech Stack
+- **React Native (Expo, TypeScript, expo-router)**
+- **Firebase** (Auth, Firestore, Security Rules)
+- **OMDb API** for metadata
+
+## Setup (optional)
+```bash
+cd cinesync
+npm install
+cp .env.example .env   # add your own OMDB_API_KEY and Firebase values
+npx expo start         # press “w” for web or scan with Expo Go
