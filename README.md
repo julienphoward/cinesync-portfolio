@@ -49,8 +49,7 @@ cinesync/
 ## My Role (Julien Howard)
 - Integrated **OMDb** (API client, search, details screens)  
 - Built **group invite** flow + Firestore rules  
-- Implemented **voting + “fairness”** ranking  
-- Wrote setup docs and moved secrets to **.env** (with history scrub)  
+- Implemented **voting algorithm + “fairness”** ranking   
 ## Screenshots
 
 <table>
